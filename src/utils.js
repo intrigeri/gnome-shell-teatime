@@ -66,7 +66,7 @@ function formatTime(seconds) {
 
     a.setTime(a.getTime()+ seconds * 1000); // set time in msec, adding the time we want
 
-    if (seconds > 3600)
+    if (seconds >= 3600)
         return a.toLocaleFormat("%H:%M:%S");
     else
         return a.toLocaleFormat("%M:%S");
