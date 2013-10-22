@@ -64,7 +64,7 @@ function getSettings(schema) {
 function formatTime(seconds) {
     let a = new Date(0,0,0); // important: hour needs to be set to zero in _locale_ time
 
-    a.setTime(a.getTime()+ seconds * 1000); // set time in msec, adding the time we want
+    a.setTime(seconds * 1000); // set time in msec, adding the time we want
 
     if (seconds > 3600)
         return a.toLocaleFormat("%H:%M:%S");
