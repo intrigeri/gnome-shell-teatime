@@ -1,0 +1,26 @@
+Source: gnome-shell-extension-teatime
+Section: gnome
+Priority: extra
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Uploaders: intrigeri <intrigeri@debian.org>
+Build-Depends: dpkg-dev (>= 1.16.1~),
+               debhelper (>= 9)
+Standards-Version: 3.9.4
+Homepage: https://github.com/oleid/gnome-shell-teatime.git
+Vcs-Svn: svn://anonscm.debian.org/pkg-gnome/packages/unstable/gnome-shell-extension-teatime
+Vcs-Browser: http://anonscm.debian.org/viewvc/pkg-gnome/packages/unstable/gnome-shell-extension-teatime
+
+Package: gnome-shell-extension-teatime
+Architecture: all
+Depends: ${misc:Depends},
+         gnome-shell (>= 3.6),
+         gnome-shell (<< 3.11),
+         gir1.2-clutter-1.0,
+         gir1.2-glib-2.0,
+         gir1.2-gnomedesktop-3.0,
+         gir1.2-gtk-3.0,
+         hicolor-icon-theme
+Recommends: gnome-tweak-tool
+Description: tea brewing timer extension for GNOME Shell
+ gnome-shell-extension-teatime is an extension for helping in brewing tea
+ in GNOME Shell, featuring support for various configurable timers.

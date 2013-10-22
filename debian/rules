@@ -1,0 +1,17 @@
+#!/usr/bin/make -f
+
+include /usr/share/dpkg/default.mk
+
+PACKAGE = gnome-shell-extension-teatime
+DESTDIR = $(CURDIR)/debian/$(PACKAGE)
+
+%:
+	dh $@
+
+get-orig-source:
+	git clone https://github.com/oleid/gnome-shell-teatime.git gnome-shell-extension-teatime-$(DEB_VERSION_UPSTREAM)
+	cd gnome-shell-extension-teatime-$(DEB_VERSION_UPSTREAM) && \
+		git checkout `echo $(DEB_VERSION_UPSTREAM) | sed 's/.*git//'` && \
+    rm -rf debian
+	tar --exclude-vcs -caf gnome-shell-extension-teatime_$(DEB_VERSION_UPSTREAM).orig.tar.xz gnome-shell-extension-teatime-$(DEB_VERSION_UPSTREAM)
+	rm -rf gnome-shell-extension-teatime-$(DEB_VERSION_UPSTREAM)
