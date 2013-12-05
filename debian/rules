@@ -6,7 +6,7 @@ PACKAGE = gnome-shell-extension-teatime
 DESTDIR = $(CURDIR)/debian/$(PACKAGE)
 
 %:
-	dh $@
+	dh $@ --with autoreconf
 
 get-orig-source:
 	git clone https://github.com/oleid/gnome-shell-teatime.git gnome-shell-extension-teatime-$(DEB_VERSION_UPSTREAM)
