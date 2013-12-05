@@ -1,7 +1,8 @@
-gnome-shell-extension-teatime (0~20131205.gitcc9506f-1~1.gbpb6ada1) UNRELEASED; urgency=low
+gnome-shell-extension-teatime (0~20131205.gitcc9506f-1~2.gbpc66803) UNRELEASED; urgency=low
 
-  ** SNAPSHOT build @b6ada13596740c715cf725d62d35e84029e86819 **
+  ** SNAPSHOT build @c6680399f7fae3dc248ad472abf67e15a70037c7 **
 
   * Initial release. (Closes: #725309)
+  * Update source location of installed files, upstream moved them.
 
  -- intrigeri <intrigeri@debian.org>  Thu, 05 Dec 2013 15:12:10 +0100
