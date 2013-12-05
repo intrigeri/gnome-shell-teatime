@@ -1,4 +1,4 @@
-*.js                  usr/share/gnome-shell/extensions/TeaTime@oleid.mescharet.de
-*.json                usr/share/gnome-shell/extensions/TeaTime@oleid.mescharet.de
-schemas/*.xml         usr/share/glib-2.0/schemas
-utilities-teatime.svg usr/share/icons/hicolor/scalable/apps
+src/*.js                  usr/share/gnome-shell/extensions/TeaTime@oleid.mescharet.de
+src/*.json                usr/share/gnome-shell/extensions/TeaTime@oleid.mescharet.de
+src/schemas/*.xml         usr/share/glib-2.0/schemas
+src/utilities-teatime.svg usr/share/icons/hicolor/scalable/apps
