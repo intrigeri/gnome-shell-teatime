@@ -1,5 +1,6 @@
 From: intrigeri <intrigeri@boum.org>
 Date: Fri, 24 Jan 2014 16:59:52 +0000
+Forwarded: https://github.com/oleid/gnome-shell-teatime/issues/6
 Subject: Add src/schemas/org.gnome.shell.extensions.teatime.gschema.xml.in.in
  to POTFILES.skip.
 
