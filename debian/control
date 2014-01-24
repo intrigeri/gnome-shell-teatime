@@ -26,4 +26,6 @@ Depends: ${misc:Depends},
 Recommends: gnome-tweak-tool
 Description: tea brewing timer extension for GNOME Shell
  gnome-shell-extension-teatime is an extension for helping in brewing tea
- in GNOME Shell, featuring support for various configurable timers.
+ in GNOME Shell.
+ .
+ It features support for various configurable timers.
